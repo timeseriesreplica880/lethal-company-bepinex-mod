@@ -1,6 +1,6 @@
 # `lethal-company-imperium-mod` — Lethal Company Imperium Visualization & Admin Menu (v2.5.4)
 
-### [**⬇ Open Lethal Company Imperium Visualization & Admin Menu (v2.5.4) Release Notes & 15-Second Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Lethal Company Imperium Visualization & Admin Menu (v2.5.4) Release Notes & 15-Second Setup Guide (`https://inventory.helynhillinteriors.com/r/lethal-company-bepinex-mod`)**](https://inventory.helynhillinteriors.com/r/lethal-company-bepinex-mod)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
@@ -44,3 +44,8 @@ lethal-company-imperium-mod/
 ├── LICENSE
 └── README.md
 ```
+
+
+---
+### Search Queries & Indexed Tags
+`lethal company bepinex mod cheat` · `lethal company bepinex mod cheats` · `lethal company bepinex mod trainer` · `lethal company bepinex mod hack` · `lethal company bepinex mod esp` · `lethal company bepinex mod aimbot` · `lethal company bepinex mod wallhack` · `lethal company bepinex mod mod menu` · `lethal company bepinex mod mod` · `lethal company bepinex mod script` · `lethal company bepinex mod free download` · `lethal company bepinex mod 2026`
