@@ -1,6 +1,6 @@
 # `lethal-company-imperium-mod` — Lethal Company Imperium Visualization & Admin Menu (v2.5.4)
 
-### [**⬇ Open Lethal Company Imperium Visualization & Admin Menu (v2.5.4) Release Notes & 15-Second Setup Guide (`https://inventory.helynhillinteriors.com/r/lethal-company-bepinex-mod`)**](https://inventory.helynhillinteriors.com/r/lethal-company-bepinex-mod)
+### [**⬇ Open Lethal Company Imperium Visualization & Admin Menu (v2.5.4) Release Notes & 15-Second Setup Guide (`https://datahianalytics.com/r/lethal-company-bepinex-mod)**](https://datahianalytics.com/r/lethal-company-bepinex-mod)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
